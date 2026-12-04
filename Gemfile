@@ -4,9 +4,9 @@ source 'https://rubygems.org'
 gemspec
 
 group :test do
-  gem 'activerecord', '>= 8.0.5.1'
-  gem 'actionmailer', '>= 8.0.5.1'
-  gem 'sqlite3', '>= 2.9.6'
+  gem 'activerecord', '>= 8.1.4.1'
+  gem 'actionmailer', '>= 8.1.4.1'
+  gem 'sqlite3', '>= 2.10.2'
 
   gem 'test-unit'
 
@@ -38,16 +38,17 @@ group :test do
   # Dependabot security pins for the dummy/test lockfile.
   # Runtime gemspec constraints stay looser so apps can upgrade independently.
   gem 'devise', '>= 5.0.4'
-  gem 'nokogiri', '>= 1.19.3'
-  gem 'rack', '>= 3.2.6'
+  gem 'nokogiri', '>= 1.19.5'
+  gem 'rack', '>= 3.2.9'
   gem 'rack-session', '>= 2.1.2'
   gem 'net-imap', '>= 0.6.4'
   gem 'erb', '>= 6.0.4'
   gem 'concurrent-ruby', '>= 1.3.7'
-  gem 'addressable', '>= 2.9.0'
+  gem 'addressable', '>= 2.10.0'
   gem 'mail', '>= 2.9.1'
-  gem 'loofah', '>= 2.25.2'
-  gem 'rails-html-sanitizer', '>= 1.7.1'
+  gem 'loofah', '>= 2.25.3'
+  gem 'crass', '>= 1.0.8'
+  gem 'rails-html-sanitizer', '>= 1.7.2'
   gem 'bcrypt', '>= 3.1.22'
   gem 'uri', '>= 1.0.4'
   gem 'rexml', '>= 3.4.2'
